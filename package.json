@@ -1,6 +1,6 @@
 {
   "name": "kilo-acp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "ACP adapter for Kilo Code CLI - bridges Agent Client Protocol to Kilo",
   "type": "module",
   "bin": {
