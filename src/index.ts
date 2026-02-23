@@ -61,6 +61,16 @@ class KiloAgent implements Agent {
       agentCapabilities: {
         loadSession: false,
       },
+      authMethods: [
+        {
+          id: "kilo-login",
+          name: "Terminal Login",
+          description: "Login to Kilo via terminal",
+          // @ts-ignore - The registry requires this field but the SDK types don't include it yet.
+          type: "terminal",
+          args: ["login"]
+        }
+      ]
     };
   }
 

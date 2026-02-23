@@ -29,7 +29,7 @@
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/kilo-org/kilo-acp"
+    "url": "https://github.com/Kvadratni/kilo-acp"
   },
   "keywords": [
     "kilo",
@@ -38,9 +38,5 @@
     "agent-client-protocol",
     "ai",
     "coding-agent"
-  ],
-  "repository": {
-  "type": "git",
-  "url": "https://github.com/Kvadratni/kilo-acp"
-}
+  ]
 }
